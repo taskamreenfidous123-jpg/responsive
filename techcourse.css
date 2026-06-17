@@ -1,0 +1,81 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+.tech-courses{
+    padding:100px 0;
+    background:
+    linear-gradient(rgba(0,0,0,0.75),
+    rgba(0,0,0,0.75)),
+    url("techimg.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.heading h1{
+    color:#fff;
+    font-size:55px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.heading p{
+    color:#dcdcdc;
+    font-size:18px;
+    max-width:750px;
+    margin:auto;
+    margin-bottom:60px;
+}
+
+.course-card{
+    background:#ffffff;
+    padding:35px 25px;
+    border-radius:20px;
+    text-align:center;
+    height:100%;
+    transition:0.4s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.course-card:hover{
+    transform:translateY(-10px);
+}
+
+.course-icon{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.course-card h3{
+    color:darkblue;
+    margin-bottom:15px;
+    font-size:24px;
+    font-weight:600;
+}
+
+.course-card p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.btn-course{
+    display:inline-block;
+    padding:12px 30px;
+    background:darkblue;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-course:hover{
+    background:darkblue;
+    color:#fff;
+}

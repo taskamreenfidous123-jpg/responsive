@@ -1,0 +1,179 @@
+/* =========================
+   Technologies Section
+========================= */
+
+#technologies{
+    padding: 100px 0;
+    min-height: 100vh;
+
+    background:
+    linear-gradient(
+        rgba(0, 10, 30, 0.85),
+        rgba(0, 10, 30, 0.85)
+    ),
+    url("technopic2.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Heading */
+
+#technologies h1{
+    color: #ffffff;
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px rgba(0,123,255,0.8);
+}
+
+#technologies .lead{
+    color: #d6e4ff;
+    max-width: 850px;
+    margin: auto;
+    font-size: 1.15rem;
+    line-height: 1.8;
+}
+
+/* Cards */
+
+#technologies .card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 20px;
+
+    transition: all 0.4s ease;
+    overflow: hidden;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Top Blue Line */
+
+#technologies .card::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(
+        to right,
+        #00c6ff,
+        #0072ff
+    );
+}
+
+/* Hover Effect */
+
+#technologies .card:hover{
+    transform: translateY(-12px);
+
+    box-shadow:
+    0 15px 35px rgba(0,123,255,0.35);
+
+    border-color: rgba(0,198,255,0.5);
+}
+
+/* Card Content */
+
+#technologies .card-body{
+    padding: 30px 25px;
+}
+
+#technologies .card-title{
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+#technologies .card-text{
+    color: #d8d8d8;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Bottom Section */
+
+#technologies h4{
+    color: #00c6ff;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#technologies .text-muted{
+    color: #ffffff !important;
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* Buttons (if added later) */
+
+.btn-tech{
+    background: linear-gradient(
+        45deg,
+        #0072ff,
+        #00c6ff
+    );
+
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+
+    transition: 0.4s ease;
+}
+
+.btn-tech:hover{
+    transform: scale(1.05);
+
+    box-shadow:
+    0 0 20px rgba(0,198,255,0.6);
+}
+
+/* Responsive */
+
+@media (max-width:768px){
+
+    #technologies{
+        padding: 70px 0;
+    }
+
+    #technologies h1{
+        font-size: 2.3rem;
+    }
+
+    #technologies .lead{
+        font-size: 1rem;
+    }
+
+    #technologies .card-title{
+        font-size: 1.3rem;
+    }
+
+    #technologies h4{
+        font-size: 1.7rem;
+    }
+}
+
+.card-title i{
+    color: #00c6ff;
+    font-size: 26px;
+    margin-right: 10px;
+    transition: 0.4s ease;
+}
+
+.card:hover .card-title i{
+    color: #ffffff;
+    transform: scale(1.2);
+    text-shadow: 0 0 15px #00c6ff;
+}

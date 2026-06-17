@@ -1,0 +1,157 @@
+/* =========================
+   BUSINESS PAGE CSS
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+/* Business Section */
+
+.business-section{
+    padding:100px 0;
+    background:linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.75)
+    ),
+    url("abtpic.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    color:#fff;
+}
+
+/* Heading */
+
+.business-section h1{
+    font-size:3.5rem;
+    font-weight:700;
+    margin-bottom:20px;
+    color:#ffffff;
+}
+
+.business-section .lead{
+    font-size:1.2rem;
+    max-width:800px;
+    margin:auto;
+    color:#d8d8d8;
+}
+
+/* Service Cards */
+
+.business-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:35px 25px;
+    height:100%;
+    transition:0.4s ease;
+    text-align:center;
+}
+
+.business-card:hover{
+    transform:translateY(-12px);
+    background:rgba(255,255,255,0.15);
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+
+.business-card h3{
+    color:#00d4ff;
+    font-size:1.5rem;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.business-card p{
+    color:#e5e5e5;
+    line-height:1.8;
+    font-size:15px;
+}
+
+/* Why Choose Us Section */
+
+.business-section h2{
+    font-size:2.5rem;
+    font-weight:700;
+    color:#00d4ff;
+}
+
+.business-section .row.mt-5 p{
+    font-size:1.1rem;
+    color:#d8d8d8;
+    max-width:900px;
+    margin:auto;
+    line-height:1.9;
+}
+
+/* Animation */
+
+.business-card{
+    animation:fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .business-section h1{
+        font-size:2.8rem;
+    }
+
+    .business-section h2{
+        font-size:2rem;
+    }
+}
+
+@media(max-width:768px){
+
+    .business-section{
+        padding:70px 20px;
+    }
+
+    .business-section h1{
+        font-size:2.2rem;
+    }
+
+    .business-section .lead{
+        font-size:1rem;
+    }
+
+    .business-card{
+        padding:25px;
+    }
+}
+
+@media(max-width:576px){
+
+    .business-section h1{
+        font-size:1.8rem;
+    }
+
+    .business-section h2{
+        font-size:1.6rem;
+    }
+
+    .business-card h3{
+        font-size:1.3rem;
+    }
+}
